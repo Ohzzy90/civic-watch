@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "122283652061",
+    "project_id": "citizen-reporters",
+    "storage_bucket": "citizen-reporters.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122283652061:android:1ed0bf1ea56ae7ce54bc34",
+        "android_client_info": {
+          "package_name": "com.example.citizen_reporter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFvqLyCwWIK2MHbHSf3VLolE6-CBuaWnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
